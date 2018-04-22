@@ -14,6 +14,6 @@ Standard video for phones: 3GP videos. It also has a resolution of 144p, 240p, t
 
 Video for PC without audio: Mp4 video but with muted speaker icon next to it. These videos will not see the video. 
 Audio - Audio: Mp4 format but audio, Audio MP4  
-
+![How to download videos from youtube to computer](https://cdn-images-1.medium.com/max/1600/1*1mtDFPmL8l0pM_TMEppMmg.jpeg)
 _Depending on the download youtube video on the computer or phone you choose a proper download link then click and download as when downloading a regular file. Also, if you use a computer with download software, you can download link coppy from this website then download the software. If your download time is too long or [youtube playlist downloader online](https://medium.com/@jolietina95/youtube-playlist-downloader-online-178b1de14710) multiple continuously with these, then you probably will not download in 5-10 minutes, then you can download normally. Now you know **how to download videos from yotube** to your computer right? Please share it to everyone to know_
 
